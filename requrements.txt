@@ -1,0 +1,6 @@
+datasets[vision]
+ipykernel
+matplotlib
+torch>=2.3
+torchvision
+tqdm
