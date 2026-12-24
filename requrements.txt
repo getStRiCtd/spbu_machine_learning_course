@@ -1,6 +1,10 @@
+crowd-kit==1.4.2
 datasets[vision]
 ipykernel
 matplotlib
+numpy
+pandas
+scikit-learn
 torch>=2.3
 torchvision
 tqdm
