@@ -1,0 +1,47 @@
+{
+  "RU": [
+    "google/gemini-2.5-flash-lite",
+    "Разметь обращения в поддержку. R — возврат денег, C — отмена, S — статус, O — другое. Для каждой строки выдай одну букву по порядку. Ответь только буквами через пробел.",
+    8
+  ],
+  "EN": [
+    "google/gemini-2.5-flash-lite",
+    "Classify support tickets. R = refund, C = cancellation, S = status, O = other. Give one letter per line in order. Reply only with letters separated by spaces.",
+    8
+  ],
+  "Ponytail": [
+    "google/gemini-2.5-flash-lite",
+    "Classify support tickets. R = refund, C = cancellation, S = status, O = other. Give one letter per line in order. Reply only with letters separated by spaces. Do the least work needed. Skip anything optional. No preamble, no explanations.",
+    8
+  ],
+  "Caveman": [
+    "google/gemini-2.5-flash-lite",
+    "Tickets: R refund, C cancel, S status, O other. One letter each, in order, spaces only.",
+    8
+  ],
+  "Few-shot": [
+    "google/gemini-2.5-flash-lite",
+    "Classify support tickets. R = refund, C = cancellation, S = status, O = other. Give one letter per line in order. Reply only with letters separated by spaces.\nExamples:\nВыключите тариф и верните оплату за этот месяц -> R\nВозврат уже согласовали. Когда зачислят деньги? -> S\nОтмените заказ пока не уехал со склада -> C\nМогу ли я вернуть наушники без коробки? -> O\nПоменяйте адрес на Лесную 9 -> O\nНе надо возвращать деньги. Остановите автопродление -> C\nГде мой курьер? -> S\nСписали дважды. Второй платёж прошу вернуть -> R",
+    8
+  ],
+  "GEPA": [
+    "google/gemini-2.5-flash-lite",
+    "Classify support tickets into four categories: R (refund), C (cancellation), S (status), or O (other).\n\nRules:\n- R: Explicit requests for money back or payment reversals.\n- C: Requests to stop, annul, or remove items from an order/subscription.\n- S: Inquiries regarding the progress, location, or timing of an existing request or delivery.\n- O: General inquiries, policy questions, or modifications that do not involve direct refunds or cancellations.\n\nIf a ticket contains multiple intents, prioritize the primary action. If a ticket asks about policy or process (e.g., \"how long does it take?\") rather than the status of a specific request, classify as O.\n\nOutput one letter per line. Provide no additional text.",
+    8
+  ],
+  "EN x1": [
+    "google/gemini-2.5-flash-lite",
+    "Classify support tickets. R = refund, C = cancellation, S = status, O = other. Give one letter per line in order. Reply only with letters separated by spaces.",
+    1
+  ],
+  "EN x24": [
+    "google/gemini-2.5-flash-lite",
+    "Classify support tickets. R = refund, C = cancellation, S = status, O = other. Give one letter per line in order. Reply only with letters separated by spaces.",
+    24
+  ],
+  "gemini-3.1-flash-lite": [
+    "google/gemini-3.1-flash-lite",
+    "Classify support tickets. R = refund, C = cancellation, S = status, O = other. Give one letter per line in order. Reply only with letters separated by spaces.",
+    8
+  ]
+}

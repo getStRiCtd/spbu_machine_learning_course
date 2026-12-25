@@ -1,5 +1,6 @@
 crowd-kit==1.4.2
 datasets[vision]
+gepa==0.0.27
 ipykernel
 matplotlib
 numpy
