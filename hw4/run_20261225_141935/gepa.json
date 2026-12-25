@@ -1,0 +1,14 @@
+[
+  {
+    "prompt": "Classify support tickets. R = refund, C = cancellation, S = status, O = other. Give one letter per line in order. Reply only with letters separated by spaces.",
+    "dev": 0.625
+  },
+  {
+    "prompt": "Classify support tickets into four categories: R (refund), C (cancellation), S (status), or O (other). \n\nFollow these rules:\n- R: Requests for money back or payment reversals.\n- C: Requests to stop, annul, or remove items from an order/subscription.\n- S: Inquiries about the progress, location, or timing of an existing request or delivery.\n- O: General inquiries, policy questions, or modifications that do not involve refunds or cancellations.\n\nOutput only one letter per line in the order of the input. Use space-separated letters if requested, or one letter per line as specified. Provide no additional text.",
+    "dev": 0.6875
+  },
+  {
+    "prompt": "Classify support tickets into four categories: R (refund), C (cancellation), S (status), or O (other).\n\nRules:\n- R: Explicit requests for money back or payment reversals.\n- C: Requests to stop, annul, or remove items from an order/subscription.\n- S: Inquiries regarding the progress, location, or timing of an existing request or delivery.\n- O: General inquiries, policy questions, or modifications that do not involve direct refunds or cancellations.\n\nIf a ticket contains multiple intents, prioritize the primary action. If a ticket asks about policy or process (e.g., \"how long does it take?\") rather than the status of a specific request, classify as O.\n\nOutput one letter per line. Provide no additional text.",
+    "dev": 0.8125
+  }
+]
